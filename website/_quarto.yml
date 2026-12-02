@@ -10,6 +10,7 @@ execute:
 
 website:
   title: "Junwei (Ivy) Sun"
+  site-url: "https://ivysun14.github.io/"
   navbar:
     left:
       - href: index.qmd#home
