@@ -1,15 +1,141 @@
 ---
-title: "Junwei (Ivy) Sun"
-image: selfie.jpg
-about:
-  template: jolla
-  links:
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/junwei-sun-966832218/
-    - icon: github
-      text: Github
-      href: https://github.com/ivysun14
+pagetitle: "Junwei (Ivy) Sun"
 ---
 
-My name is Junwei (Ivy) Sun and I am originally from Shanghai, China. I am a second-year Biostatistics PhD student at Johns Hopkins University with interests in genomics, AI/ML, and their intersection (perhaps this falls under AI for Science:). Currently I am exploring the use of agentic AI to accelerate scientific workflows and discovery, and I am equally interested in statistical tools that assess when such systems can be trusted. The main focus area I have explored is single-cell perturbation modeling, where I benchmark published perturbation models and audit frontier coding agents on how they approach this open biological problem.
+```{=html}
+<div class="profile" id="home">
+  <img src="selfie.jpg" alt="Photo of Junwei (Ivy) Sun">
+  <div>
+    <div class="profile-name">Junwei (Ivy) Sun</div>
+    <p class="tagline">PhD student in Biostatistics · Johns Hopkins Bloomberg School of Public Health</p>
+    <div class="icon-links">
+      <a href="mailto:jsun140@jh.edu" title="Email" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+      <a href="https://scholar.google.com/citations?user=G7ILCVywr8sC&hl=en" title="Google Scholar" aria-label="Google Scholar" target="_blank"><i class="ai ai-google-scholar"></i></a>
+      <a href="https://github.com/ivysun14" title="GitHub" aria-label="GitHub" target="_blank"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com/in/junwei-sun-966832218/" title="LinkedIn" aria-label="LinkedIn" target="_blank"><i class="bi bi-linkedin"></i></a>
+    </div>
+    <div class="contact-line"><i class="bi bi-envelope"></i>&nbsp; <a href="mailto:jsun140@jh.edu">jsun140@jh.edu</a></div>
+  </div>
+</div>
+```
+
+## <i class="bi bi-person section-icon"></i>About me
+
+I am a second-year Biostatistics PhD student at Johns Hopkins University, advised by [Prof. Yiqun T. Chen](https://yiqunchen.github.io/). Before Hopkins, I earned my M.S. in Statistics from Stanford University, where I was fortunate to work with [Prof. Sylvia Plevritis](https://plevritislab.stanford.edu/) and [Prof. Kara L. Davis](https://kldavislab.org/). I earned my B.S. in Computational and Systems Biology from UCLA.
+
+My research sits at the intersection of biology and AI/ML. I am interested in computational methods that model and simulate biological systems, and in agentic AI that accelerates scientific workflows — and, increasingly, in understanding *how* these models and agents arrive at their answers.
+
+## <i class="bi bi-mortarboard section-icon"></i>Education
+
+::: {.timeline}
+
+::: {.tl-item}
+[Sep 2025 – Current]{.tl-date}<br>
+[Johns Hopkins University]{.tl-title} · Baltimore, MD<br>
+[Ph.D. in Biostatistics · Advisor: Yiqun T. Chen]{.tl-sub}
+:::
+
+::: {.tl-item}
+[Sep 2023 – Jun 2025]{.tl-date}<br>
+[Stanford University]{.tl-title} · Stanford, CA<br>
+[M.S. in Statistics]{.tl-sub}
+:::
+
+::: {.tl-item}
+[Sep 2019 – Jun 2023]{.tl-date}<br>
+[University of California, Los Angeles]{.tl-title} · Los Angeles, CA<br>
+[B.S. in Computational and Systems Biology · Minor in Neuroscience]{.tl-sub}
+:::
+
+:::
+
+## <i class="bi bi-journal-text section-icon"></i>Research {#research .page-section}
+
+My most recent research benchmarks and characterizes machine-learning methods and AI agents for single-cell perturbation modeling. Building on this, I will move on to model and agent interpretability more broadly, beyond perturbation modeling. A full list is on [<i class="ai ai-google-scholar"></i> Google Scholar](https://scholar.google.com/citations?user=G7ILCVywr8sC&hl=en).
+
+### <i class="bi bi-hourglass-split section-icon"></i>Ongoing work
+
+::: {.pub}
+[Characterizing Coding-Agent Strategies for Open Biological Problems]{.pub-title}<br>
+Studying how frontier LLM coding agents (Claude, GPT, Gemini) build ML models that predict transcriptome-wide responses to gene knockdowns: which factors (model, environment, harness, agent profile, evaluation disclosure) drive their success, and which solution strategies they converge on.
+:::
+
+### <i class="bi bi-file-earmark-text section-icon"></i>Preprints & workshop papers
+
+::: {.pub}
+[Beyond Expression Prediction: Benchmarking Differential Expression Classification in Single-Cell Perturbation Models]{.pub-title}<br>
+[**Junwei Sun**, Yuxun He, Ouyang Zhu, Yiqun T. Chen]{.pub-authors}<br>
+[bioRxiv, 2026]{.pub-venue}
+[[<i class="ai ai-biorxiv"></i>](https://doi.org/10.64898/2026.07.20.739620){title="bioRxiv preprint" aria-label="bioRxiv preprint"}]{.pub-links}
+:::
+
+::: {.pub}
+[Rethinking Perturbation Prediction Baselines]{.pub-title}<br>
+[**Junwei Sun**, Ouyang Zhu, Yiqun T. Chen]{.pub-authors}<br>
+[ICLR 2026 Workshop: Generative AI in Genomics (Gen²), poster]{.pub-venue}
+[[<i class="bi bi-file-earmark-richtext"></i>](https://iclr.cc/virtual/2026/10013723){title="ICLR 2026 workshop page" aria-label="ICLR 2026 workshop page"}]{.pub-links}
+:::
+
+### <i class="bi bi-journal-check section-icon"></i>Peer-reviewed articles
+
+::: {.pub}
+[Results of a phase 1 trial testing ruxolitinib plus venetoclax in patients with relapsed/refractory acute myeloid leukemia]{.pub-title}<br>
+[Uma Borate, Cristina E. Tognon, Yazan F. Madanat, Shikha Misra, Andy Kaempf, Prapti A. Patel, Kara L. Davis, **Junwei Sun**, Lucille Stuani, Eric D. Eisenmann, Christopher A. Eide, Stephen E. Kurtz, Kevin Watanabe-Smith, Kara Johnson, Astraea Jager, Stein-Erik Gullaksen, Bridget Robinson, Tania Vu, Sylvia K. Plevritis, Sharyn D. Baker, Jessica Minnier, Peter Clement, Sammantha Avaylon, Madison Hayes, Laura F. Newell, Arpita P. Gandhi, Jessica Leonard, Brandon Hayes-Lattin, Sumithira Vasu, Rachel J. Cook, Gabrielle Meyers, Richard T. Maziarz, Elie Traer, Ronan Swords, Jeffrey W. Tyner, Brian J. Druker, Jennifer N. Saultz]{.pub-authors}<br>
+[Blood Neoplasia, 3(2):100205, 2026]{.pub-venue}
+[[<i class="ai ai-doi"></i>](https://doi.org/10.1016/j.bneo.2026.100205){title="DOI: 10.1016/j.bneo.2026.100205" aria-label="DOI"}]{.pub-links}
+:::
+
+::: {.pub}
+[Molecular characterization of the sea lamprey retina illuminates the evolutionary origin of retinal cell types]{.pub-title}<br>
+[Junqiang Wang, Lin Zhang, Martina Cavallini, Ali Pahlevan, **Junwei Sun**, Ala Morshedian, Gordon L. Fain, Alapakkam P. Sampath, Yi-Rong Peng]{.pub-authors}<br>
+[Nature Communications, 15:10761, 2024]{.pub-venue}
+[[<i class="ai ai-doi"></i>](https://doi.org/10.1038/s41467-024-55019-x){title="DOI: 10.1038/s41467-024-55019-x" aria-label="DOI"}]{.pub-links}
+:::
+
+## <i class="bi bi-briefcase section-icon"></i>Experience {#experience .page-section}
+
+::: {.exp-item}
+<div class="exp-logo"><img src="assets/logos/moderna.webp" alt="Moderna logo" loading="lazy"></div>
+
+::: {.exp-body}
+[Jun 2024 – Aug 2024]{.tl-date}<br>
+[Moderna]{.tl-title} · Individualized Neoantigen Therapy (INT) Engineering · Boston, MA<br>
+[Bioinformatics Software Engineering Intern]{.tl-sub}
+
+- Designed an automated validation framework in Nextflow and Python for the RNA-seq pipeline supporting personalized cancer therapy research, with Docker containerization for reproducible runs.
+:::
+:::
+
+::: {.exp-item}
+<div class="exp-logo"><img src="assets/logos/bch.webp" alt="Boston Children's Hospital logo" loading="lazy"></div>
+
+::: {.exp-body}
+[Jun 2023 – Sep 2023]{.tl-date}<br>
+[Boston Children's Hospital]{.tl-title} · Boston, MA<br>
+[Bioinformatics Intern]{.tl-sub}
+
+- Developed an automated analysis pipeline for single-cell RNA sequencing data using Bash, R and Python on a high-performance computing cluster.
+:::
+:::
+
+## <i class="bi bi-easel section-icon"></i>Teaching {#teaching .page-section}
+
+::: {.timeline}
+
+::: {.tl-item}
+[Fall 2026 · 2nd term]{.tl-date}<br>
+[Teaching Assistant]{.tl-title} · Johns Hopkins Bloomberg School of Public Health<br>
+[PH.140.622.01 Statistical Methods in Public Health II]{.tl-sub}
+:::
+
+::: {.tl-item}
+[Fall 2026 · 1st term]{.tl-date}<br>
+[Teaching Assistant]{.tl-title} · Johns Hopkins Bloomberg School of Public Health<br>
+[PH.140.644.01 Statistical Machine Learning: Methods, Theory, and Applications]{.tl-sub}
+:::
+
+:::
+
+## <i class="bi bi-stars section-icon"></i>Miscellaneous {#misc .page-section}
+
+Outside of research, I love horseback riding — my profile photo was taken in high school with the horse I used to ride :)

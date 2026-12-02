@@ -1,1 +1,145 @@
-/* css styles */
+/* ---------- Home: profile header ---------- */
+.profile {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin: 1.5rem 0 2rem;
+}
+.profile img {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.profile h1 { margin: 0 0 .25rem; }
+.profile .tagline { margin: 0 0 .9rem; opacity: .8; }
+@media (max-width: 600px) {
+  .profile { flex-direction: column; text-align: center; }
+  .profile .icon-links { justify-content: center; }
+}
+
+/* ---------- Icon links ---------- */
+.icon-links { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+.profile .icon-links { font-size: 1.6rem; }
+.icon-links a { color: inherit; text-decoration: none; opacity: .75; transition: opacity .15s, color .15s; }
+.icon-links a:hover { opacity: 1; color: var(--bs-link-color); }
+.contact-line { margin-top: .6rem; font-size: .95rem; opacity: .85; }
+.contact-line a { text-decoration: none; }
+
+/* small inline icon links (publications, course pages) */
+a.inline-icon {
+  text-decoration: none;
+  margin-left: .35rem;
+  font-size: 1.05em;
+  opacity: .8;
+}
+a.inline-icon:hover { opacity: 1; }
+.pub-links { display: inline-flex; gap: .6rem; font-size: 1.25rem; vertical-align: middle; }
+.pub-links a { text-decoration: none; opacity: .8; }
+.pub-links a:hover { opacity: 1; }
+
+/* ---------- Vertical timeline ---------- */
+.timeline {
+  position: relative;
+  margin: 1rem 0 2rem;
+  padding-left: 1.6rem;
+  border-left: 2px solid color-mix(in srgb, var(--dark) 35%, transparent);
+}
+.tl-item { position: relative; margin-bottom: 1.5rem; }
+.tl-item:last-child { margin-bottom: 0; }
+.tl-item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.6rem - 7px);
+  top: .35rem;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--light);
+  border: 2px solid var(--dark);
+  box-shadow: 0 0 0 3px var(--bs-body-bg, #fff);
+}
+.tl-date {
+  font-size: .85rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  opacity: .65;
+}
+.tl-title { font-weight: 700; font-size: 1.05rem; }
+.tl-sub { font-style: italic; opacity: .85; }
+.tl-body { margin-top: .35rem; }
+.tl-body ul { margin-bottom: 0; padding-left: 1.1rem; }
+
+/* ---------- Publications ---------- */
+.pub {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.1rem;
+  box-shadow: 0 2px 8px rgba(20,54,95,.08);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.pub { position: relative; overflow: hidden; padding-left: 1.45rem; }
+.pub::before {
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px;
+  background: var(--dark);
+}
+.pub:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(20,54,95,.16); }
+.pub-title { font-weight: 700; }
+.pub-authors { opacity: .9; }
+.pub-venue { font-style: italic; opacity: .85; }
+.section-icon { margin-right: .45rem; color: var(--site-accent); }
+.profile-name { font-size: 2.3rem; font-weight: 600; line-height: 1.2; margin-bottom: .3rem; }
+
+/* ---------- Single-page sections ---------- */
+html { scroll-behavior: smooth; }
+#home, #research, #experience, #teaching, #misc { scroll-margin-top: 80px; }
+h2.page-section, .page-section > h2 {
+  margin-top: 3.5rem;
+  font-size: 2rem;
+}
+/* keep the navbar pinned so the tabs are always clickable */
+#quarto-header.headroom--unpinned { transform: none !important; top: 0 !important; }
+#quarto-header { transform: none !important; top: 0 !important; }
+/* let the last section scroll all the way to the top when its tab is clicked */
+section#misc { min-height: 55vh; }
+
+.tl-title { color: var(--bs-heading-color, inherit); }
+.tl-date { color: var(--site-blue); opacity: .9; }
+.profile {
+}
+.profile img {
+  padding: 5px;
+  background: var(--ring);
+  box-shadow: 0 6px 18px rgba(4,83,175,.22);
+}
+.profile .icon-links a, .contact-line a { color: var(--site-blue); opacity: .9; }
+.pub > :last-child, .pub p:last-child { margin-bottom: 0; }
+
+/* solid rule under section headings */
+main h2 {
+  padding-bottom: .45rem;
+  border-bottom: 3px solid var(--dark) !important;
+}
+
+/* ---------- Experience: large logo left, details right ---------- */
+.exp-item {
+  display: flex; gap: 1.5rem; align-items: center;
+  margin: 1.2rem 0 1.8rem;
+}
+.exp-logo {
+  flex: 0 0 170px; height: 100px;
+  display: flex; align-items: center; justify-content: center;
+  background: #fff; border-radius: 14px; padding: .8rem 1rem;
+  border: 1px solid var(--card-border);
+  box-shadow: 0 3px 12px rgba(4,83,175,.10);
+}
+.exp-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.exp-body { flex: 1 1 auto; }
+.exp-body ul { margin: .4rem 0 0; padding-left: 1.1rem; }
+@media (max-width: 600px) {
+  .exp-item { flex-direction: column; align-items: flex-start; gap: .8rem; }
+  .exp-logo { flex-basis: auto; width: 150px; height: 84px; }
+}

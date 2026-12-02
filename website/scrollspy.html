@@ -1,0 +1,48 @@
+<script>
+// Highlight the navbar tab for the section currently in view.
+document.addEventListener("DOMContentLoaded", function () {
+  const ids = ["home", "research", "experience", "teaching", "misc"];
+  const links = {};
+  document.querySelectorAll(".navbar .nav-link").forEach(a => {
+    const h = a.getAttribute("href") || "";
+    const id = h.split("#")[1];
+    if (ids.includes(id)) links[id] = a;
+  });
+  function update() {
+    let current = "home";
+    for (const id of ids) {
+      const el = document.getElementById(id);
+      if (el && el.getBoundingClientRect().top <= headerH() + 60) current = id;
+    }
+    if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) current = ids[ids.length - 1];
+    for (const id in links) {
+      links[id].classList.toggle("active", id === current);
+      if (id === current) links[id].setAttribute("aria-current", "page");
+      else links[id].removeAttribute("aria-current");
+    }
+  }
+  // Tab click: scroll so the section's heading sits just below the navbar.
+  function headerH() {
+    const h = document.getElementById("quarto-header");
+    return h ? h.getBoundingClientRect().height : 0;
+  }
+  function jump(id, smooth) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const target = id === "home" ? 0 :
+      (el.querySelector("h2") || el).getBoundingClientRect().top + window.scrollY - headerH() - 16;
+    window.scrollTo({ top: Math.max(0, target), behavior: smooth ? "smooth" : "auto" });
+  }
+  for (const id in links) {
+    links[id].addEventListener("click", function (e) {
+      e.preventDefault();
+      history.replaceState(null, "", "#" + id);
+      jump(id, true);
+    });
+  }
+  const initial = (location.hash || "").slice(1);
+  if (ids.includes(initial)) setTimeout(() => jump(initial, false), 50);
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+});
+</script>

@@ -1,5 +1,8 @@
 project:
   type: website
+  resources:
+    - assets/academicons/fonts/*
+    - assets/logos/*
   output-dir: ../docs
 
 execute:
@@ -9,17 +12,24 @@ website:
   title: "Junwei (Ivy) Sun"
   navbar:
     left:
-      - href: index.qmd
+      - href: index.qmd#home
         text: Home
-      - href: about.qmd
-        text: About
-      - href: publications.qmd
-        text: Publications
+      - href: index.qmd#research
+        text: Research
+      - href: index.qmd#experience
+        text: Experience
+      - href: index.qmd#teaching
+        text: Teaching
+      - href: index.qmd#misc
+        text: Miscellaneous
+  page-footer:
+    center: "© 2026 Junwei (Ivy) Sun"
 
 format:
   html:
     theme:
-      light: cosmo
+      light: [cosmo, theme-light.scss]
       dark: [darkly, theme-dark.scss]
-    css: styles.css
-    toc: true
+    toc: false
+    include-after-body: scrollspy.html
+    css: [styles.css, assets/academicons/css/academicons.min.css]

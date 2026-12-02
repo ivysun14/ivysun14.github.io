@@ -1,10 +1,20 @@
 /*-- scss:defaults --*/
-// Overrides applied on top of the "darkly" theme in dark mode only.
-$navbar-bg: #222222;          // match darkly's page background instead of its teal-blue primary
-$navbar-fg: #e6e6e6;          // navbar text color
-$navbar-hl: #ffffff;          // navbar link hover/active color
+// Same two colors in dark mode (on top of "darkly"): bisque navbar, bisque photo ring.
+$bisque: #FFE4C4;
+$blue:   #0453af;
+$primary:    #3d86e0;
+$link-color: #7fb0f0;        // lighter tint of the blue so links stay readable on the dark page
+$navbar-bg:  $bisque;
+$navbar-fg:  #13315c;
+$navbar-hl:  $blue;
+$body-bg:    #101826;
+$headings-color: #f3ece4;
 
 /*-- scss:rules --*/
-.navbar {
-  border-bottom: 1px solid #3a3a3a;   // thin divider so the navbar still reads as a bar
+:root {
+  --light: #{$bisque}; --dark: #{$blue};
+  --site-accent: #{$bisque}; --ring: #{$bisque}; --site-blue: #7fb0f0;
+  --card-bg: #182335; --card-border: rgba(255,255,255,.08);
 }
+.navbar { border-bottom: 0; }
+.navbar .nav-link.active { box-shadow: inset 0 -3px 0 $blue; }

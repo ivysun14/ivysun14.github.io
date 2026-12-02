@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/
+// Two-color palette: light bisque #FFE4C4 + dark blue #0453af (light mode, on top of "cosmo").
+$bisque: #FFE4C4;
+$blue:   #0453af;
+$primary:    $blue;
+$link-color: $blue;
+$navbar-bg:  $bisque;
+$navbar-fg:  #13315c;
+$navbar-hl:  $blue;
+$headings-color: #0b2e5e;
+$body-bg:    #fffaf5;
+
+/*-- scss:rules --*/
+:root {
+  --light: #{$bisque}; --dark: #{$blue};
+  --site-accent: #{$blue}; --ring: #{$blue}; --site-blue: #{$blue};
+  --card-bg: #ffffff; --card-border: rgba(4,83,175,.12);
+}
+.navbar .nav-link.active { box-shadow: inset 0 -3px 0 $blue; }
