@@ -51,14 +51,7 @@ My research sits at the intersection of biology and AI/ML. I am interested in co
 
 ## <i class="bi bi-journal-text section-icon"></i>Research {#research .page-section}
 
-My most recent research benchmarks and characterizes machine-learning methods and AI agents for single-cell perturbation modeling. Building on this, I will move on to model and agent interpretability more broadly, beyond perturbation modeling. A full list is on [<i class="ai ai-google-scholar"></i> Google Scholar](https://scholar.google.com/citations?user=G7ILCVywr8sC&hl=en).
-
-### <i class="bi bi-hourglass-split section-icon"></i>Ongoing work
-
-::: {.pub}
-[Characterizing Coding-Agent Strategies for Open Biological Problems]{.pub-title}<br>
-Studying how frontier LLM coding agents (Claude, GPT, Gemini) build ML models that predict transcriptome-wide responses to gene knockdowns: which factors (model, environment, harness, agent profile, evaluation disclosure) drive their success, and which solution strategies they converge on.
-:::
+My most recent projects benchmark and characterize machine-learning methods and AI agents for single-cell perturbation modeling. This work sparked my interest in model and agent interpretability: why some models outperform others, and how agents come to understand a task and refine their own solutions. Next, I am excited to explore agent interpretability more deeply, toward understanding how AI agents reason, make decisions, and self-correct when tackling open scientific problems. A full list is on [<i class="ai ai-google-scholar"></i> Google Scholar](https://scholar.google.com/citations?user=G7ILCVywr8sC&hl=en).
 
 ### <i class="bi bi-file-earmark-text section-icon"></i>Preprints & workshop papers
 
@@ -66,7 +59,7 @@ Studying how frontier LLM coding agents (Claude, GPT, Gemini) build ML models th
 [Beyond Expression Prediction: Benchmarking Differential Expression Classification in Single-Cell Perturbation Models]{.pub-title}<br>
 [**Junwei Sun**, Yuxun He, Ouyang Zhu, Yiqun T. Chen]{.pub-authors}<br>
 [bioRxiv, 2026]{.pub-venue}
-[[<i class="ai ai-biorxiv"></i>](https://doi.org/10.64898/2026.07.20.739620){title="bioRxiv preprint" aria-label="bioRxiv preprint"}]{.pub-links}
+[[<i class="ai ai-biorxiv"></i>](https://doi.org/10.64898/2026.07.20.739620){title="bioRxiv preprint" aria-label="bioRxiv preprint"} [<i class="bi bi-github"></i>](https://github.com/ivysun14/Project-Perturb){title="Code on GitHub" aria-label="Code on GitHub"}]{.pub-links}
 :::
 
 ::: {.pub}
