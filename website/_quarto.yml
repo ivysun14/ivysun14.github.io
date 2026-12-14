@@ -3,15 +3,24 @@ project:
   resources:
     - assets/academicons/fonts/*
     - assets/logos/*
+    - assets/figures/*
+    - assets/figures/full/*
+    - og-image.jpg
   output-dir: ../docs
 
 execute:
   freeze: auto  # re-render only when source changes
 
 website:
-  title: "Junwei (Ivy) Sun"
+  title: "Junwei (Ivy) Sun | Biostatistics PhD, Johns Hopkins"
   site-url: "https://ivysun14.github.io/"
+  description: "Junwei (Ivy) Sun is a Biostatistics PhD student at Johns Hopkins working on machine learning and AI agents for biology, and on model and agent interpretability."
+  image: og-image.jpg
+  image-alt: "Junwei (Ivy) Sun, Biostatistics PhD student at Johns Hopkins University"
+  open-graph: true
+  twitter-card: true
   navbar:
+    title: "Junwei (Ivy) Sun"
     left:
       - href: index.qmd#home
         text: Home

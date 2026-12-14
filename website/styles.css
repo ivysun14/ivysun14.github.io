@@ -143,3 +143,53 @@ main h2 {
   .exp-item { flex-direction: column; align-items: flex-start; gap: .8rem; }
   .exp-logo { flex-basis: auto; width: 150px; height: 84px; }
 }
+
+/* ---------- News ---------- */
+.news ul { list-style: none; padding-left: 0; margin: .4rem 0 0; }
+.news li { position: relative; padding: .35rem 0 .35rem 6.5rem; border-bottom: 1px solid var(--card-border); }
+.news li:last-child { border-bottom: 0; }
+.news-date { position: absolute; left: 0; top: .45rem; font-weight: 600; font-size: .85rem; color: var(--site-blue); white-space: nowrap; }
+
+@media (max-width: 600px) { .news li { padding-left: 0; } .news-date { position: static; display: block; } }
+
+/* ---------- Publication summary + figure ---------- */
+.pub.has-fig { display: grid; grid-template-columns: minmax(0,1fr) 220px; gap: 1.2rem; align-items: center; }
+.pub-text > :last-child { margin-bottom: 0; }
+.pub-fig, .pub.has-fig p:has(> img.pub-fig) { margin: 0; }
+img.pub-fig { width: 100%; height: auto; max-height: 150px; object-fit: contain; background: #fff; border-radius: 6px; border: 1px solid var(--card-border); padding: 4px; }
+@media (max-width: 700px) {
+  .pub.has-fig { grid-template-columns: 1fr; }
+  img.pub-fig { max-height: 220px; }
+}
+
+/* ---------- Wider page ---------- */
+#quarto-content main.content { max-width: 1060px; margin-left: auto; margin-right: auto; padding-left: 2rem; padding-right: 2rem; }
+
+/* ---------- About me with Education on the right ---------- */
+.about-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+.about-text > :first-child { margin-top: 0; }
+.about-edu h3 { margin-top: 0; font-size: 1.25rem; }
+.about-edu .timeline { margin-top: .6rem; }
+@media (min-width: 901px) {
+  .about-grid { align-items: stretch; }
+  .about-text > :last-child { margin-bottom: 0; }
+  .about-edu { display: flex; flex-direction: column; }
+  .about-edu .timeline { flex: 1 1 auto; margin-bottom: 0; display: flex; flex-direction: column; justify-content: space-between; }
+  .about-edu .tl-item { margin-bottom: 0; }
+}
+@media (max-width: 900px) {
+  .about-grid { grid-template-columns: 1fr; gap: 1rem; }
+  #quarto-content main.content { padding-left: 1rem; padding-right: 1rem; }
+}
+
+/* ---------- Click-to-enlarge figure viewer ---------- */
+img.pub-fig[data-full] { cursor: zoom-in; transition: box-shadow .15s ease; }
+img.pub-fig[data-full]:hover { box-shadow: 0 4px 14px rgba(4,83,175,.25); }
+#fig-viewer { position: fixed; inset: 0; z-index: 2000; background: rgba(10,20,35,.82); display: flex; align-items: center; justify-content: center; padding: 2rem; cursor: zoom-out; }
+#fig-viewer[hidden] { display: none; }
+#fig-viewer figure { margin: 0; max-width: min(1200px, 100%); max-height: 100%; display: flex; flex-direction: column; align-items: center; }
+#fig-viewer img { max-width: 100%; max-height: calc(100vh - 7rem); object-fit: contain; background: #fff; border-radius: 6px; cursor: default; }
+#fig-viewer figcaption { color: #f1f1f1; font-size: .9rem; margin-top: .7rem; text-align: center; }
+.fig-close { position: absolute; top: .8rem; right: 1.2rem; font-size: 2.2rem; line-height: 1; color: #fff; background: none; border: 0; cursor: pointer; }
+
+img.pub-fig.pub-fig-tall { max-height: 230px; }

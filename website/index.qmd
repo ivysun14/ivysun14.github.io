@@ -1,5 +1,8 @@
 ---
-pagetitle: "Junwei (Ivy) Sun"
+pagetitle: "Junwei (Ivy) Sun | Biostatistics PhD, Johns Hopkins"
+page-layout: full
+image: og-image.jpg
+image-alt: "Junwei (Ivy) Sun, Biostatistics PhD student at Johns Hopkins University"
 ---
 
 ```{=html}
@@ -21,18 +24,27 @@ pagetitle: "Junwei (Ivy) Sun"
 
 ## <i class="bi bi-person section-icon"></i>About me
 
+::: {.about-grid}
+::: {.about-text}
 I am a second-year Biostatistics PhD student at Johns Hopkins University, advised by [Prof. Yiqun T. Chen](https://yiqunchen.github.io/). Before Hopkins, I earned my M.S. in Statistics from Stanford University, where I was fortunate to work with [Prof. Sylvia Plevritis](https://plevritislab.stanford.edu/) and [Prof. Kara L. Davis](https://kldavislab.org/). I earned my B.S. in Computational and Systems Biology from UCLA.
 
-My research sits at the intersection of biology and AI/ML. I am interested in computational methods that model and simulate biological systems, and in agentic AI that accelerates scientific workflows — and, increasingly, in understanding *how* these models and agents arrive at their answers.
+I am broadly interested in the intersection of biology and AI/ML:
 
-## <i class="bi bi-mortarboard section-icon"></i>Education
+- Computational methods that model and simulate biological systems
+- Agentic AI that accelerates scientific workflows
+
+My recent projects benchmark and characterize machine-learning methods and AI agents for single-cell perturbation modeling. The work sparked my interest in model and agent interpretability: why some models outperform others, and how agents come to understand and refine their own solutions. Next up I am excited to explore agent interpretability more deeply, toward understanding how AI agents reason, make decisions, and self-correct when tackling open scientific problems.
+:::
+
+::: {.about-edu}
+### <i class="bi bi-mortarboard section-icon"></i>Education
 
 ::: {.timeline}
 
 ::: {.tl-item}
 [Sep 2025 – Current]{.tl-date}<br>
-[Johns Hopkins University]{.tl-title} · Baltimore, MD<br>
-[Ph.D. in Biostatistics · Advisor: Yiqun T. Chen]{.tl-sub}
+[Johns Hopkins University]{.tl-title} · Baltimore,&nbsp;MD<br>
+[Ph.D. in Biostatistics · Advisor: Yiqun&nbsp;T.&nbsp;Chen]{.tl-sub}
 :::
 
 ::: {.tl-item}
@@ -43,46 +55,68 @@ My research sits at the intersection of biology and AI/ML. I am interested in co
 
 ::: {.tl-item}
 [Sep 2019 – Jun 2023]{.tl-date}<br>
-[University of California, Los Angeles]{.tl-title} · Los Angeles, CA<br>
+[University of California, Los Angeles]{.tl-title} · Los&nbsp;Angeles,&nbsp;CA<br>
 [B.S. in Computational and Systems Biology · Minor in Neuroscience]{.tl-sub}
 :::
 
 :::
+:::
+:::
+
+## <i class="bi bi-megaphone section-icon"></i>News
+
+::: {.news}
+- [Jul 2026]{.news-date} Preprint *Beyond Expression Prediction: Benchmarking Differential Expression Classification in Single-Cell Perturbation Models* is out on [bioRxiv](https://doi.org/10.64898/2026.07.20.739620).
+- [Jun 2026]{.news-date} Passed the Biostatistics first-year comprehensive exams in biostatistical methods, advanced data science, and statistical theory.
+- [Apr 2026]{.news-date} Presented *Rethinking Perturbation Prediction Baselines* as a poster at the [ICLR 2026 Gen² workshop](https://iclr.cc/virtual/2026/10013723).
+:::
 
 ## <i class="bi bi-journal-text section-icon"></i>Research {#research .page-section}
 
-My most recent projects benchmark and characterize machine-learning methods and AI agents for single-cell perturbation modeling. This work sparked my interest in model and agent interpretability: why some models outperform others, and how agents come to understand a task and refine their own solutions. Next, I am excited to explore agent interpretability more deeply, toward understanding how AI agents reason, make decisions, and self-correct when tackling open scientific problems. A full list is on [<i class="ai ai-google-scholar"></i> Google Scholar](https://scholar.google.com/citations?user=G7ILCVywr8sC&hl=en).
+A full list of publications is on [<i class="ai ai-google-scholar"></i> Google Scholar](https://scholar.google.com/citations?user=G7ILCVywr8sC&hl=en).
 
-### <i class="bi bi-file-earmark-text section-icon"></i>Preprints & workshop papers
+### <i class="bi bi-file-earmark-text section-icon"></i>Preprints
 
-::: {.pub}
+::: {.pub .has-fig}
+::: {.pub-text}
 [Beyond Expression Prediction: Benchmarking Differential Expression Classification in Single-Cell Perturbation Models]{.pub-title}<br>
 [**Junwei Sun**, Yuxun He, Ouyang Zhu, Yiqun T. Chen]{.pub-authors}<br>
 [bioRxiv, 2026]{.pub-venue}
 [[<i class="ai ai-biorxiv"></i>](https://doi.org/10.64898/2026.07.20.739620){title="bioRxiv preprint" aria-label="bioRxiv preprint"} [<i class="bi bi-github"></i>](https://github.com/ivysun14/Project-Perturb){title="Code on GitHub" aria-label="Code on GitHub"}]{.pub-links}
 :::
-
-::: {.pub}
-[Rethinking Perturbation Prediction Baselines]{.pub-title}<br>
-[**Junwei Sun**, Ouyang Zhu, Yiqun T. Chen]{.pub-authors}<br>
-[ICLR 2026 Workshop: Generative AI in Genomics (Gen²), poster]{.pub-venue}
-[[<i class="bi bi-file-earmark-richtext"></i>](https://iclr.cc/virtual/2026/10013723){title="ICLR 2026 workshop page" aria-label="ICLR 2026 workshop page"}]{.pub-links}
+![](assets/figures/perturb.webp){.pub-fig data-full="assets/figures/full/perturb_full.webp" data-caption="Benchmarking tasks: unseen-perturbation and cellular-context generalization across four cell lines (Sun et al., bioRxiv 2026)." title="Click to enlarge" fig-alt="Benchmarking tasks"}
 :::
 
 ### <i class="bi bi-journal-check section-icon"></i>Peer-reviewed articles
 
-::: {.pub}
+::: {.pub .has-fig}
+::: {.pub-text}
 [Results of a phase 1 trial testing ruxolitinib plus venetoclax in patients with relapsed/refractory acute myeloid leukemia]{.pub-title}<br>
-[Uma Borate, Cristina E. Tognon, Yazan F. Madanat, Shikha Misra, Andy Kaempf, Prapti A. Patel, Kara L. Davis, **Junwei Sun**, Lucille Stuani, Eric D. Eisenmann, Christopher A. Eide, Stephen E. Kurtz, Kevin Watanabe-Smith, Kara Johnson, Astraea Jager, Stein-Erik Gullaksen, Bridget Robinson, Tania Vu, Sylvia K. Plevritis, Sharyn D. Baker, Jessica Minnier, Peter Clement, Sammantha Avaylon, Madison Hayes, Laura F. Newell, Arpita P. Gandhi, Jessica Leonard, Brandon Hayes-Lattin, Sumithira Vasu, Rachel J. Cook, Gabrielle Meyers, Richard T. Maziarz, Elie Traer, Ronan Swords, Jeffrey W. Tyner, Brian J. Druker, Jennifer N. Saultz]{.pub-authors}<br>
+[Uma Borate, Cristina E. Tognon, …, **Junwei Sun**, …, Brian J. Druker, Jennifer N. Saultz]{.pub-authors}<br>
 [Blood Neoplasia, 3(2):100205, 2026]{.pub-venue}
 [[<i class="ai ai-doi"></i>](https://doi.org/10.1016/j.bneo.2026.100205){title="DOI: 10.1016/j.bneo.2026.100205" aria-label="DOI"}]{.pub-links}
 :::
+![](assets/figures/aml_combined.webp){.pub-fig .pub-fig-tall data-full="assets/figures/full/aml_combined_full.webp" data-caption="(A) Study design, from the visual abstract. (B) Distributional shift analysis with Earth Mover’s Distance and permutation testing, adapted from SARA (Supplemental Figure 2B). Borate et al., Blood Neoplasia 2026." title="Click to enlarge" fig-alt="Study design and Earth Mover's Distance permutation workflow"}
+:::
 
-::: {.pub}
+::: {.pub .has-fig}
+::: {.pub-text}
+[LLMs Underperform on Classifying Anxiety and Depression Using Therapy Conversations: A First-Step Benchmark]{.pub-title}<br>
+[**Junwei Sun**, Siqi Ma, Yiran Fan, Peter Washington]{.pub-authors}<br>
+[Applied Sciences, 16(7):3388, 2026]{.pub-venue}
+[[<i class="ai ai-doi"></i>](https://doi.org/10.3390/app16073388){title="DOI: 10.3390/app16073388" aria-label="DOI"} [<i class="bi bi-github"></i>](https://github.com/ivysun14/Mental-Health-Prediction){title="Code on GitHub" aria-label="Code on GitHub"}]{.pub-links}
+:::
+![](assets/figures/mhp.webp){.pub-fig data-full="assets/figures/full/mhp_full.webp" data-caption="Figure 1 — Overview of the methods (Sun et al., Applied Sciences 2026)." title="Click to enlarge" fig-alt="Study overview figure"}
+:::
+
+::: {.pub .has-fig}
+::: {.pub-text}
 [Molecular characterization of the sea lamprey retina illuminates the evolutionary origin of retinal cell types]{.pub-title}<br>
 [Junqiang Wang, Lin Zhang, Martina Cavallini, Ali Pahlevan, **Junwei Sun**, Ala Morshedian, Gordon L. Fain, Alapakkam P. Sampath, Yi-Rong Peng]{.pub-authors}<br>
 [Nature Communications, 15:10761, 2024]{.pub-venue}
 [[<i class="ai ai-doi"></i>](https://doi.org/10.1038/s41467-024-55019-x){title="DOI: 10.1038/s41467-024-55019-x" aria-label="DOI"}]{.pub-links}
+:::
+![](assets/figures/lamprey.webp){.pub-fig data-full="assets/figures/full/lamprey_c_full.webp" data-caption="Figure 1c — Cell atlas of the adult lamprey retina (Wang et al., Nature Communications 2024)." title="Click to enlarge" fig-alt="UMAP of lamprey retinal cell types"}
 :::
 
 ## <i class="bi bi-briefcase section-icon"></i>Experience {#experience .page-section}
@@ -131,4 +165,4 @@ My most recent projects benchmark and characterize machine-learning methods and 
 
 ## <i class="bi bi-stars section-icon"></i>Miscellaneous {#misc .page-section}
 
-Outside of research, I love horseback riding — my profile photo was taken in high school with the horse I used to ride :)
+Outside of research, I love horseback riding — my profile photo was taken in high school with the horse I used to&nbsp;ride&nbsp;:)

@@ -2,50 +2,50 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Junwei (Ivy) Sun",
+    "title": "Junwei (Ivy) Sun | Biostatistics PhD, Johns Hopkins",
     "section": "",
     "text": "Junwei (Ivy) Sun\n    PhD student in Biostatistics · Johns Hopkins Bloomberg School of Public Health\n    \n      \n      \n      \n      \n    \n      jsun140@jh.edu"
   },
   {
     "objectID": "index.html#about-me",
     "href": "index.html#about-me",
-    "title": "Junwei (Ivy) Sun",
+    "title": "Junwei (Ivy) Sun | Biostatistics PhD, Johns Hopkins",
     "section": "About me",
-    "text": "About me\nI am a second-year Biostatistics PhD student at Johns Hopkins University, advised by Prof. Yiqun T. Chen. Before Hopkins, I earned my M.S. in Statistics from Stanford University, where I was fortunate to work with Prof. Sylvia Plevritis and Prof. Kara L. Davis. I earned my B.S. in Computational and Systems Biology from UCLA.\nMy research sits at the intersection of biology and AI/ML. I am interested in computational methods that model and simulate biological systems, and in agentic AI that accelerates scientific workflows — and, increasingly, in understanding how these models and agents arrive at their answers."
+    "text": "About me\n\n\nI am a second-year Biostatistics PhD student at Johns Hopkins University, advised by Prof. Yiqun T. Chen. Before Hopkins, I earned my M.S. in Statistics from Stanford University, where I was fortunate to work with Prof. Sylvia Plevritis and Prof. Kara L. Davis. I earned my B.S. in Computational and Systems Biology from UCLA.\nI am broadly interested in the intersection of biology and AI/ML:\n\nComputational methods that model and simulate biological systems\nAgentic AI that accelerates scientific workflows\n\nMy recent projects benchmark and characterize machine-learning methods and AI agents for single-cell perturbation modeling. The work sparked my interest in model and agent interpretability: why some models outperform others, and how agents come to understand and refine their own solutions. Next up I am excited to explore agent interpretability more deeply, toward understanding how AI agents reason, make decisions, and self-correct when tackling open scientific problems.\n\n\nEducation\n\n\nSep 2025 – Current Johns Hopkins University · Baltimore, MD Ph.D. in Biostatistics · Advisor: Yiqun T. Chen\n\n\nSep 2023 – Jun 2025 Stanford University · Stanford, CA M.S. in Statistics\n\n\nSep 2019 – Jun 2023 University of California, Los Angeles · Los Angeles, CA B.S. in Computational and Systems Biology · Minor in Neuroscience"
   },
   {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Junwei (Ivy) Sun",
-    "section": "Education",
-    "text": "Education\n\n\nSep 2025 – Current Johns Hopkins University · Baltimore, MD Ph.D. in Biostatistics · Advisor: Yiqun T. Chen\n\n\nSep 2023 – Jun 2025 Stanford University · Stanford, CA M.S. in Statistics\n\n\nSep 2019 – Jun 2023 University of California, Los Angeles · Los Angeles, CA B.S. in Computational and Systems Biology · Minor in Neuroscience"
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Junwei (Ivy) Sun | Biostatistics PhD, Johns Hopkins",
+    "section": "News",
+    "text": "News\n\n\nJul 2026 Preprint Beyond Expression Prediction: Benchmarking Differential Expression Classification in Single-Cell Perturbation Models is out on bioRxiv.\nJun 2026 Passed the Biostatistics first-year comprehensive exams in biostatistical methods, advanced data science, and statistical theory.\nApr 2026 Presented Rethinking Perturbation Prediction Baselines as a poster at the ICLR 2026 Gen² workshop."
   },
   {
     "objectID": "index.html#research",
     "href": "index.html#research",
-    "title": "Junwei (Ivy) Sun",
+    "title": "Junwei (Ivy) Sun | Biostatistics PhD, Johns Hopkins",
     "section": "Research",
-    "text": "Research\nMy most recent projects benchmark and characterize machine-learning methods and AI agents for single-cell perturbation modeling. This work sparked my interest in model and agent interpretability: why some models outperform others, and how agents come to understand a task and refine their own solutions. Next, I am excited to explore agent interpretability more deeply, toward understanding how AI agents reason, make decisions, and self-correct when tackling open scientific problems. A full list is on  Google Scholar.\n\nPreprints & workshop papers\n\nBeyond Expression Prediction: Benchmarking Differential Expression Classification in Single-Cell Perturbation Models Junwei Sun, Yuxun He, Ouyang Zhu, Yiqun T. Chen bioRxiv, 2026  \n\n\nRethinking Perturbation Prediction Baselines Junwei Sun, Ouyang Zhu, Yiqun T. Chen ICLR 2026 Workshop: Generative AI in Genomics (Gen²), poster \n\n\n\nPeer-reviewed articles\n\nResults of a phase 1 trial testing ruxolitinib plus venetoclax in patients with relapsed/refractory acute myeloid leukemia Uma Borate, Cristina E. Tognon, Yazan F. Madanat, Shikha Misra, Andy Kaempf, Prapti A. Patel, Kara L. Davis, Junwei Sun, Lucille Stuani, Eric D. Eisenmann, Christopher A. Eide, Stephen E. Kurtz, Kevin Watanabe-Smith, Kara Johnson, Astraea Jager, Stein-Erik Gullaksen, Bridget Robinson, Tania Vu, Sylvia K. Plevritis, Sharyn D. Baker, Jessica Minnier, Peter Clement, Sammantha Avaylon, Madison Hayes, Laura F. Newell, Arpita P. Gandhi, Jessica Leonard, Brandon Hayes-Lattin, Sumithira Vasu, Rachel J. Cook, Gabrielle Meyers, Richard T. Maziarz, Elie Traer, Ronan Swords, Jeffrey W. Tyner, Brian J. Druker, Jennifer N. Saultz Blood Neoplasia, 3(2):100205, 2026 \n\n\nMolecular characterization of the sea lamprey retina illuminates the evolutionary origin of retinal cell types Junqiang Wang, Lin Zhang, Martina Cavallini, Ali Pahlevan, Junwei Sun, Ala Morshedian, Gordon L. Fain, Alapakkam P. Sampath, Yi-Rong Peng Nature Communications, 15:10761, 2024"
+    "text": "Research\nA full list of publications is on  Google Scholar.\n\nPreprints\n\n\nBeyond Expression Prediction: Benchmarking Differential Expression Classification in Single-Cell Perturbation Models Junwei Sun, Yuxun He, Ouyang Zhu, Yiqun T. Chen bioRxiv, 2026  \n\n\n\n\n\nPeer-reviewed articles\n\n\nResults of a phase 1 trial testing ruxolitinib plus venetoclax in patients with relapsed/refractory acute myeloid leukemia Uma Borate, Cristina E. Tognon, …, Junwei Sun, …, Brian J. Druker, Jennifer N. Saultz Blood Neoplasia, 3(2):100205, 2026 \n\n\n\n\n\nLLMs Underperform on Classifying Anxiety and Depression Using Therapy Conversations: A First-Step Benchmark Junwei Sun, Siqi Ma, Yiran Fan, Peter Washington Applied Sciences, 16(7):3388, 2026  \n\n\n\n\n\nMolecular characterization of the sea lamprey retina illuminates the evolutionary origin of retinal cell types Junqiang Wang, Lin Zhang, Martina Cavallini, Ali Pahlevan, Junwei Sun, Ala Morshedian, Gordon L. Fain, Alapakkam P. Sampath, Yi-Rong Peng Nature Communications, 15:10761, 2024"
   },
   {
     "objectID": "index.html#experience",
     "href": "index.html#experience",
-    "title": "Junwei (Ivy) Sun",
+    "title": "Junwei (Ivy) Sun | Biostatistics PhD, Johns Hopkins",
     "section": "Experience",
     "text": "Experience\n\n\n\n\n\nJun 2024 – Aug 2024 Moderna · Individualized Neoantigen Therapy (INT) Engineering · Boston, MA Bioinformatics Software Engineering Intern\n\nDesigned an automated validation framework in Nextflow and Python for the RNA-seq pipeline supporting personalized cancer therapy research, with Docker containerization for reproducible runs.\n\n\n\n\n\n\n\n\nJun 2023 – Sep 2023 Boston Children’s Hospital · Boston, MA Bioinformatics Intern\n\nDeveloped an automated analysis pipeline for single-cell RNA sequencing data using Bash, R and Python on a high-performance computing cluster."
   },
   {
     "objectID": "index.html#teaching",
     "href": "index.html#teaching",
-    "title": "Junwei (Ivy) Sun",
+    "title": "Junwei (Ivy) Sun | Biostatistics PhD, Johns Hopkins",
     "section": "Teaching",
     "text": "Teaching\n\n\nFall 2026 · 2nd term Teaching Assistant · Johns Hopkins Bloomberg School of Public Health PH.140.622.01 Statistical Methods in Public Health II\n\n\nFall 2026 · 1st term Teaching Assistant · Johns Hopkins Bloomberg School of Public Health PH.140.644.01 Statistical Machine Learning: Methods, Theory, and Applications"
   },
   {
     "objectID": "index.html#misc",
     "href": "index.html#misc",
-    "title": "Junwei (Ivy) Sun",
+    "title": "Junwei (Ivy) Sun | Biostatistics PhD, Johns Hopkins",
     "section": "Miscellaneous",
-    "text": "Miscellaneous\nOutside of research, I love horseback riding — my profile photo was taken in high school with the horse I used to ride :)"
+    "text": "Miscellaneous\nOutside of research, I love horseback riding — my profile photo was taken in high school with the horse I used to ride :)"
   }
 ]

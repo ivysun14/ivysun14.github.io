@@ -46,3 +46,23 @@ document.addEventListener("DOMContentLoaded", function () {
   update();
 });
 </script>
+<div id="fig-viewer" role="dialog" aria-modal="true" aria-label="Full figure" hidden>
+  <button type="button" class="fig-close" aria-label="Close">&times;</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+<script>
+// Click a publication thumbnail to open the paper's full figure.
+document.addEventListener("DOMContentLoaded", function () {
+  const box = document.getElementById("fig-viewer");
+  const big = box.querySelector("img"), cap = box.querySelector("figcaption");
+  function close() { box.hidden = true; document.body.style.overflow = ""; }
+  document.querySelectorAll("img.pub-fig[data-full]").forEach(function (t) {
+    t.addEventListener("click", function () {
+      big.src = t.dataset.full; big.alt = t.alt; cap.textContent = t.dataset.caption || "";
+      box.hidden = false; document.body.style.overflow = "hidden";
+    });
+  });
+  box.addEventListener("click", function (e) { if (e.target !== big) close(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !box.hidden) close(); });
+});
+</script>
