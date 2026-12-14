@@ -195,8 +195,8 @@ img.pub-fig[data-full]:hover { box-shadow: 0 4px 14px rgba(4,83,175,.25); }
 img.pub-fig.pub-fig-tall { max-height: 230px; }
 
 /* ---------- Compact layout: more content in the first screen ---------- */
-html { font-size: 15px !important; }
-#quarto-content main.content { max-width: 920px; }
+html { font-size: 17px !important; }
+#quarto-content main.content { max-width: 1060px; }
 #quarto-content { padding-top: 0; }
 main.content > :first-child, #home { margin-top: 0; }
 .profile { gap: 1.6rem; margin: .6rem 0 1rem; }
